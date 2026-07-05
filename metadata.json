@@ -1,0 +1,6 @@
+{
+  "name": "Noman Super Market",
+  "description": "A modern, high-performance online supermarket and grocery delivery web application tailored for Pakistan, featuring area-based delivery, multiple product variants, real-time cart, checkout stock validation, and comprehensive customer & admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
